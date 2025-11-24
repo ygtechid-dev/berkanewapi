@@ -1,0 +1,53 @@
+# ============================================
+# Express.js / Node.js Gitignore
+# ============================================
+
+# Node modules
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# PM2 logs
+.pnpm-debug.log
+.pids
+pids
+*.pid
+*.seed
+
+# Coverage
+coverage/
+
+# Runtime
+*.pid.lock
+
+# Cache
+.cache/
+.tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Misc
+*.swp
+*.swo
+
